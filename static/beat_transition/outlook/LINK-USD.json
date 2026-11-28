@@ -1,7 +1,7 @@
 {
   "ticker": "LINK-USD",
-  "as_of": "2026-11-27",
-  "generated_at": "2026-11-27T22:13:05Z",
+  "as_of": "2026-11-28",
+  "generated_at": "2026-11-28T20:32:05Z",
   "query_frequency": "latest_trading_day",
   "anchor_frequency": "month_end",
   "history_cutoff": {
@@ -10,10 +10,10 @@
     "3y": "2024-10-31"
   },
   "short_grid": {
-    "5d_alpha": 0.0898,
-    "1m_alpha": -13.2565,
-    "3m_alpha": -27.3614,
-    "pattern": "100"
+    "5d_alpha": -0.6392,
+    "1m_alpha": -15.3955,
+    "3m_alpha": -30.2159,
+    "pattern": "000"
   },
   "mri": {
     "heat": 0.2929,
@@ -26,28 +26,28 @@
   },
   "horizons": {
     "6m": {
+      "p": 0.4524,
+      "wins": 9,
+      "n": 20,
+      "sufficient": true,
+      "alpha_mean": 10.5937,
+      "alpha_median": -0.602
+    },
+    "1y": {
+      "p": 0.4167,
+      "wins": 7,
+      "n": 17,
+      "sufficient": true,
+      "alpha_mean": 23.2671,
+      "alpha_median": -12.8815
+    },
+    "3y": {
       "p": 0.625,
       "wins": 7,
       "n": 11,
       "sufficient": true,
-      "alpha_mean": 53.6676,
-      "alpha_median": 11.1909
-    },
-    "1y": {
-      "p": 0.5417,
-      "wins": 6,
-      "n": 11,
-      "sufficient": true,
-      "alpha_mean": 47.6899,
-      "alpha_median": 8.605
-    },
-    "3y": {
-      "p": 0.55,
-      "wins": 5,
-      "n": 9,
-      "sufficient": true,
-      "alpha_mean": 595.2044,
-      "alpha_median": 6.1807
+      "alpha_mean": 166.0541,
+      "alpha_median": 30.1306
     }
   },
   "cohort": "same_ticker_nearby",
