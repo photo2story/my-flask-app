@@ -1,11 +1,11 @@
 {
   "ticker": "487240.KS",
-  "as_of": "2026-11-25",
+  "as_of": "2026-11-27",
   "anchor_frequency": "month_end",
   "history_cutoff": {
     "6m": "2026-06-30",
     "1y": "2026-02-28",
-    "3y": "2024-09-30"
+    "3y": "2024-10-31"
   },
   "by_pattern_signal": {
     "010|Neutral": {
@@ -52,10 +52,12 @@
         "alpha_median": 49.4865
       },
       "3y": {
-        "p": 0.5,
-        "wins": 0,
-        "n": 0,
-        "sufficient": false
+        "p": 0.75,
+        "wins": 1,
+        "n": 1,
+        "sufficient": false,
+        "alpha_mean": 10.2262,
+        "alpha_median": 10.2262
       }
     },
     "000|Neutral": {
