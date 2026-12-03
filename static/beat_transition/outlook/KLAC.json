@@ -1,7 +1,7 @@
 {
   "ticker": "KLAC",
-  "as_of": "2026-12-02",
-  "generated_at": "2026-12-02T22:12:29Z",
+  "as_of": "2026-12-03",
+  "generated_at": "2026-12-03T22:26:52Z",
   "query_frequency": "latest_trading_day",
   "anchor_frequency": "month_end",
   "history_cutoff": {
@@ -10,46 +10,46 @@
     "3y": "2024-10-31"
   },
   "short_grid": {
-    "5d_alpha": 2.6814,
-    "1m_alpha": -6.1629,
-    "3m_alpha": -21.7345,
-    "pattern": "100"
+    "5d_alpha": 7.8033,
+    "1m_alpha": 0.2321,
+    "3m_alpha": -19.8945,
+    "pattern": "110"
   },
   "mri": {
     "heat": 0.3388,
     "stress": 0.5997,
     "geo": 0.3158,
     "signal": "Neutral",
-    "heat_delta_20d": -0.0366,
-    "stress_delta_20d": 0.0607,
-    "geo_delta_20d": -0.0525
+    "heat_delta_20d": -0.0188,
+    "stress_delta_20d": 0.0471,
+    "geo_delta_20d": -0.0476
   },
   "horizons": {
     "6m": {
-      "p": 0.8636,
-      "wins": 9,
-      "n": 10,
+      "p": 0.7222,
+      "wins": 6,
+      "n": 8,
       "sufficient": true,
-      "alpha_mean": 13.7808,
-      "alpha_median": 13.6833
+      "alpha_mean": 7.5177,
+      "alpha_median": 13.278
     },
     "1y": {
-      "p": 0.8636,
-      "wins": 9,
-      "n": 10,
+      "p": 0.8333,
+      "wins": 7,
+      "n": 8,
       "sufficient": true,
-      "alpha_mean": 21.5545,
-      "alpha_median": 28.4716
+      "alpha_mean": 10.5181,
+      "alpha_median": 17.24
     },
     "3y": {
-      "p": 0.7727,
-      "wins": 8,
-      "n": 10,
+      "p": 0.8333,
+      "wins": 7,
+      "n": 8,
       "sufficient": true,
-      "alpha_mean": 41.5329,
-      "alpha_median": 41.5814
+      "alpha_mean": 37.5257,
+      "alpha_median": 35.2552
     }
   },
-  "cohort": "same_ticker_nearby",
+  "cohort": "same_ticker_exact",
   "schema_version": 2
 }

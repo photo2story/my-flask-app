@@ -1,7 +1,7 @@
 {
   "ticker": "SPGI",
-  "as_of": "2026-12-02",
-  "generated_at": "2026-12-02T22:12:35Z",
+  "as_of": "2026-12-03",
+  "generated_at": "2026-12-03T22:26:58Z",
   "query_frequency": "latest_trading_day",
   "anchor_frequency": "month_end",
   "history_cutoff": {
@@ -10,46 +10,46 @@
     "3y": "2024-10-31"
   },
   "short_grid": {
-    "5d_alpha": 0.1136,
-    "1m_alpha": 1.2896,
-    "3m_alpha": 21.6718,
-    "pattern": "111"
+    "5d_alpha": -1.4263,
+    "1m_alpha": 0.8283,
+    "3m_alpha": 21.9262,
+    "pattern": "011"
   },
   "mri": {
     "heat": 0.3388,
     "stress": 0.5997,
     "geo": 0.3158,
     "signal": "Neutral",
-    "heat_delta_20d": -0.0366,
-    "stress_delta_20d": 0.0607,
-    "geo_delta_20d": -0.0525
+    "heat_delta_20d": -0.0188,
+    "stress_delta_20d": 0.0471,
+    "geo_delta_20d": -0.0476
   },
   "horizons": {
     "6m": {
-      "p": 0.3261,
-      "wins": 7,
-      "n": 22,
+      "p": 0.4583,
+      "wins": 5,
+      "n": 11,
       "sufficient": true,
-      "alpha_mean": -1.9619,
-      "alpha_median": -3.4996
+      "alpha_mean": -1.5268,
+      "alpha_median": -0.783
     },
     "1y": {
-      "p": 0.2826,
+      "p": 0.5417,
       "wins": 6,
-      "n": 22,
+      "n": 11,
       "sufficient": true,
-      "alpha_mean": -6.3851,
-      "alpha_median": -6.5629
+      "alpha_mean": 1.8187,
+      "alpha_median": 7.2907
     },
     "3y": {
-      "p": 0.275,
-      "wins": 5,
-      "n": 19,
+      "p": 0.5909,
+      "wins": 6,
+      "n": 10,
       "sufficient": true,
-      "alpha_mean": -11.3817,
-      "alpha_median": -12.4244
+      "alpha_mean": 1.7374,
+      "alpha_median": 8.4226
     }
   },
-  "cohort": "same_ticker_exact",
+  "cohort": "same_ticker_nearby",
   "schema_version": 2
 }
