@@ -1,55 +1,55 @@
 {
   "ticker": "IBM",
-  "as_of": "2026-12-07",
-  "generated_at": "2026-12-07T22:28:40Z",
+  "as_of": "2026-12-08",
+  "generated_at": "2026-12-08T22:28:47Z",
   "query_frequency": "latest_trading_day",
   "anchor_frequency": "month_end",
   "history_cutoff": {
     "6m": "2026-07-31",
-    "1y": "2026-02-28",
+    "1y": "2026-03-31",
     "3y": "2024-10-31"
   },
   "short_grid": {
-    "5d_alpha": 8.4946,
-    "1m_alpha": 13.0541,
-    "3m_alpha": 27.6926,
+    "5d_alpha": 6.192,
+    "1m_alpha": 24.8276,
+    "3m_alpha": 36.0416,
     "pattern": "111"
   },
   "mri": {
-    "heat": 0.3096,
-    "stress": 0.6488,
-    "geo": 0.3203,
-    "signal": "Neutral",
-    "heat_delta_20d": 0.0306,
-    "stress_delta_20d": -0.0442,
-    "geo_delta_20d": -0.0301
+    "heat": 0.2909,
+    "stress": 0.6864,
+    "geo": 0.3144,
+    "signal": "RiskWatch",
+    "heat_delta_20d": 0.0125,
+    "stress_delta_20d": -0.0023,
+    "geo_delta_20d": -0.0217
   },
   "horizons": {
     "6m": {
-      "p": 0.4688,
+      "p": 0.3947,
       "wins": 7,
-      "n": 15,
+      "n": 18,
       "sufficient": true,
-      "alpha_mean": -0.6227,
-      "alpha_median": -0.2279
+      "alpha_mean": -1.6261,
+      "alpha_median": -1.2415
     },
     "1y": {
-      "p": 0.5,
-      "wins": 7,
-      "n": 14,
+      "p": 0.4722,
+      "wins": 8,
+      "n": 17,
       "sufficient": true,
-      "alpha_mean": 0.9634,
-      "alpha_median": 2.1154
+      "alpha_mean": -1.089,
+      "alpha_median": -3.2824
     },
     "3y": {
-      "p": 0.5,
+      "p": 0.4062,
       "wins": 6,
-      "n": 12,
+      "n": 15,
       "sufficient": true,
-      "alpha_mean": 4.2409,
-      "alpha_median": 2.4557
+      "alpha_mean": 0.3631,
+      "alpha_median": -6.9244
     }
   },
-  "cohort": "same_ticker_exact",
+  "cohort": "same_ticker_nearby",
   "schema_version": 2
 }
