@@ -1,7 +1,7 @@
 {
   "ticker": "MS",
-  "as_of": "2026-12-16",
-  "generated_at": "2026-12-16T22:27:09Z",
+  "as_of": "2026-12-17",
+  "generated_at": "2026-12-17T22:26:43Z",
   "query_frequency": "latest_trading_day",
   "anchor_frequency": "month_end",
   "history_cutoff": {
@@ -10,44 +10,44 @@
     "3y": "2024-10-31"
   },
   "short_grid": {
-    "5d_alpha": 0.8326,
-    "1m_alpha": -0.9109,
-    "3m_alpha": -0.1053,
-    "pattern": "100"
+    "5d_alpha": 1.5461,
+    "1m_alpha": -0.2808,
+    "3m_alpha": 0.4678,
+    "pattern": "101"
   },
   "mri": {
-    "heat": 0.2493,
-    "stress": 0.7713,
-    "geo": 0.2271,
+    "heat": 0.2596,
+    "stress": 0.7572,
+    "geo": 0.213,
     "signal": "RiskWatch",
-    "heat_delta_20d": -0.0155,
-    "stress_delta_20d": -0.0005,
-    "geo_delta_20d": -0.0533
+    "heat_delta_20d": -0.0318,
+    "stress_delta_20d": 0.0415,
+    "geo_delta_20d": -0.0668
   },
   "horizons": {
     "6m": {
-      "p": 0.5,
+      "p": 0.7222,
       "wins": 6,
-      "n": 12,
+      "n": 8,
       "sufficient": true,
-      "alpha_mean": 4.9351,
-      "alpha_median": 1.5759
+      "alpha_mean": 6.558,
+      "alpha_median": 8.5498
     },
     "1y": {
-      "p": 0.5769,
-      "wins": 7,
-      "n": 12,
+      "p": 0.6111,
+      "wins": 5,
+      "n": 8,
       "sufficient": true,
-      "alpha_mean": 11.4704,
-      "alpha_median": 7.3876
+      "alpha_mean": 5.7769,
+      "alpha_median": 10.1692
     },
     "3y": {
-      "p": 0.5769,
-      "wins": 7,
-      "n": 12,
+      "p": 0.4167,
+      "wins": 2,
+      "n": 5,
       "sufficient": true,
-      "alpha_mean": 20.328,
-      "alpha_median": 41.9757
+      "alpha_mean": 19.2216,
+      "alpha_median": -1.4331
     }
   },
   "cohort": "same_ticker_nearby",
