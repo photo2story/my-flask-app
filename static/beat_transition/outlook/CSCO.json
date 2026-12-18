@@ -1,7 +1,7 @@
 {
   "ticker": "CSCO",
-  "as_of": "2026-12-17",
-  "generated_at": "2026-12-17T22:26:44Z",
+  "as_of": "2026-12-18",
+  "generated_at": "2026-12-18T22:12:32Z",
   "query_frequency": "latest_trading_day",
   "anchor_frequency": "month_end",
   "history_cutoff": {
@@ -10,46 +10,46 @@
     "3y": "2024-10-31"
   },
   "short_grid": {
-    "5d_alpha": 4.5653,
-    "1m_alpha": 32.3832,
-    "3m_alpha": 20.5661,
+    "5d_alpha": 7.9508,
+    "1m_alpha": 34.5847,
+    "3m_alpha": 26.0154,
     "pattern": "111"
   },
   "mri": {
-    "heat": 0.2596,
-    "stress": 0.7572,
-    "geo": 0.213,
-    "signal": "RiskWatch",
-    "heat_delta_20d": -0.0318,
-    "stress_delta_20d": 0.0415,
-    "geo_delta_20d": -0.0668
+    "heat": 0.3487,
+    "stress": 0.6306,
+    "geo": 0.2405,
+    "signal": "Neutral",
+    "heat_delta_20d": 0.0573,
+    "stress_delta_20d": -0.0851,
+    "geo_delta_20d": -0.0393
   },
   "horizons": {
     "6m": {
-      "p": 0.6026,
-      "wins": 23,
-      "n": 38,
+      "p": 0.66,
+      "wins": 16,
+      "n": 24,
       "sufficient": true,
-      "alpha_mean": 1.462,
-      "alpha_median": 3.0298
+      "alpha_mean": 2.1887,
+      "alpha_median": 4.2947
     },
     "1y": {
-      "p": 0.5,
-      "wins": 18,
-      "n": 36,
+      "p": 0.5625,
+      "wins": 13,
+      "n": 23,
       "sufficient": true,
-      "alpha_mean": 1.1662,
-      "alpha_median": 0.3054
+      "alpha_mean": 3.0808,
+      "alpha_median": 2.6631
     },
     "3y": {
-      "p": 0.4219,
-      "wins": 13,
-      "n": 31,
+      "p": 0.3947,
+      "wins": 7,
+      "n": 18,
       "sufficient": true,
-      "alpha_mean": -4.167,
-      "alpha_median": -14.1984
+      "alpha_mean": -2.9307,
+      "alpha_median": -16.1536
     }
   },
-  "cohort": "same_ticker_nearby",
+  "cohort": "same_ticker_exact",
   "schema_version": 2
 }
