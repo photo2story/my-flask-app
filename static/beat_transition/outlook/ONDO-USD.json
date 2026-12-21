@@ -1,7 +1,7 @@
 {
   "ticker": "ONDO-USD",
-  "as_of": "2026-12-18",
-  "generated_at": "2026-12-20T00:05:59Z",
+  "as_of": "2026-12-19",
+  "generated_at": "2026-12-21T00:06:30Z",
   "query_frequency": "latest_trading_day",
   "anchor_frequency": "month_end",
   "history_cutoff": {
@@ -10,10 +10,10 @@
     "3y": "2024-10-31"
   },
   "short_grid": {
-    "5d_alpha": -3.4119,
-    "1m_alpha": -22.0629,
-    "3m_alpha": -43.3357,
-    "pattern": "000"
+    "5d_alpha": 2.8812,
+    "1m_alpha": -17.3882,
+    "3m_alpha": -40.2429,
+    "pattern": "100"
   },
   "mri": {
     "heat": 0.3487,
@@ -26,19 +26,19 @@
   },
   "horizons": {
     "6m": {
-      "p": 0.375,
-      "wins": 4,
-      "n": 11,
+      "p": 0.3833,
+      "wins": 11,
+      "n": 29,
       "sufficient": true,
-      "alpha_mean": -5.1237,
-      "alpha_median": -13.2227
+      "alpha_mean": -10.6141,
+      "alpha_median": -24.7205
     },
     "1y": {
-      "p": 0.2917,
-      "wins": 3,
-      "n": 11,
+      "p": 0.1731,
+      "wins": 4,
+      "n": 25,
       "sufficient": true,
-      "alpha_mean": -25.8571,
+      "alpha_mean": -32.1072,
       "alpha_median": -49.6051
     },
     "3y": {
@@ -47,10 +47,9 @@
       "n": 8,
       "sufficient": true,
       "alpha_mean": -105.0096,
-      "alpha_median": -109.8632,
-      "cohort_fallback": "same_ticker_all"
+      "alpha_median": -109.8632
     }
   },
-  "cohort": "same_ticker_exact",
+  "cohort": "same_ticker_all",
   "schema_version": 2
 }
