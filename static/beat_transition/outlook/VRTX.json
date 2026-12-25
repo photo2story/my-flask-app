@@ -1,7 +1,7 @@
 {
   "ticker": "VRTX",
-  "as_of": "2026-12-21",
-  "generated_at": "2026-12-21T22:23:53Z",
+  "as_of": "2026-12-24",
+  "generated_at": "2026-12-25T22:06:57Z",
   "query_frequency": "latest_trading_day",
   "anchor_frequency": "month_end",
   "history_cutoff": {
@@ -10,46 +10,46 @@
     "3y": "2024-10-31"
   },
   "short_grid": {
-    "5d_alpha": -3.7114,
-    "1m_alpha": 1.2712,
-    "3m_alpha": 8.8448,
-    "pattern": "011"
+    "5d_alpha": -1.7051,
+    "1m_alpha": -1.854,
+    "3m_alpha": 0.8867,
+    "pattern": "001"
   },
   "mri": {
-    "heat": 0.3487,
-    "stress": 0.6306,
-    "geo": 0.2405,
+    "heat": 0.3899,
+    "stress": 0.5784,
+    "geo": 0.3033,
     "signal": "Neutral",
-    "heat_delta_20d": 0.0126,
-    "stress_delta_20d": 0.0161,
-    "geo_delta_20d": -0.0614
+    "heat_delta_20d": 0.0851,
+    "stress_delta_20d": -0.0832,
+    "geo_delta_20d": -0.0149
   },
   "horizons": {
     "6m": {
-      "p": 0.5,
-      "wins": 5,
-      "n": 10,
+      "p": 0.4333,
+      "wins": 6,
+      "n": 14,
       "sufficient": true,
-      "alpha_mean": -0.2853,
-      "alpha_median": 3.9338
+      "alpha_mean": 2.2606,
+      "alpha_median": -3.8793
     },
     "1y": {
-      "p": 0.4091,
-      "wins": 4,
-      "n": 10,
+      "p": 0.4643,
+      "wins": 6,
+      "n": 13,
       "sufficient": true,
-      "alpha_mean": 2.2682,
-      "alpha_median": -0.8983
+      "alpha_mean": 1.2355,
+      "alpha_median": -0.4573
     },
     "3y": {
-      "p": 0.3125,
-      "wins": 2,
-      "n": 7,
+      "p": 0.4583,
+      "wins": 5,
+      "n": 11,
       "sufficient": true,
-      "alpha_mean": -18.5501,
-      "alpha_median": -31.8469
+      "alpha_mean": -1.8045,
+      "alpha_median": -15.6515
     }
   },
-  "cohort": "same_ticker_exact",
+  "cohort": "same_ticker_nearby",
   "schema_version": 2
 }

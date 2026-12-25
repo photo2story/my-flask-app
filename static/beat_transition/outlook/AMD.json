@@ -1,7 +1,7 @@
 {
   "ticker": "AMD",
-  "as_of": "2026-12-21",
-  "generated_at": "2026-12-21T22:23:40Z",
+  "as_of": "2026-12-24",
+  "generated_at": "2026-12-25T22:06:42Z",
   "query_frequency": "latest_trading_day",
   "anchor_frequency": "month_end",
   "history_cutoff": {
@@ -10,46 +10,46 @@
     "3y": "2024-10-31"
   },
   "short_grid": {
-    "5d_alpha": 6.0052,
-    "1m_alpha": 17.6804,
-    "3m_alpha": -2.1,
-    "pattern": "110"
+    "5d_alpha": -7.9791,
+    "1m_alpha": -2.3791,
+    "3m_alpha": -3.0195,
+    "pattern": "000"
   },
   "mri": {
-    "heat": 0.3487,
-    "stress": 0.6306,
-    "geo": 0.2405,
+    "heat": 0.3899,
+    "stress": 0.5784,
+    "geo": 0.3033,
     "signal": "Neutral",
-    "heat_delta_20d": 0.0126,
-    "stress_delta_20d": 0.0161,
-    "geo_delta_20d": -0.0614
+    "heat_delta_20d": 0.0851,
+    "stress_delta_20d": -0.0832,
+    "geo_delta_20d": -0.0149
   },
   "horizons": {
     "6m": {
-      "p": 0.4231,
-      "wins": 5,
-      "n": 12,
+      "p": 0.4167,
+      "wins": 7,
+      "n": 17,
       "sufficient": true,
-      "alpha_mean": 8.1589,
-      "alpha_median": -0.5957
+      "alpha_mean": 1.644,
+      "alpha_median": -4.2583
     },
     "1y": {
-      "p": 0.4231,
-      "wins": 5,
-      "n": 12,
+      "p": 0.6176,
+      "wins": 10,
+      "n": 16,
       "sufficient": true,
-      "alpha_mean": 0.2,
-      "alpha_median": -3.9244
+      "alpha_mean": 24.0976,
+      "alpha_median": 19.2393
     },
     "3y": {
-      "p": 0.8846,
-      "wins": 11,
+      "p": 0.7308,
+      "wins": 9,
       "n": 12,
       "sufficient": true,
-      "alpha_mean": 60.2623,
-      "alpha_median": 50.5533
+      "alpha_mean": 39.6957,
+      "alpha_median": 33.0461
     }
   },
-  "cohort": "same_ticker_nearby",
+  "cohort": "same_ticker_exact",
   "schema_version": 2
 }

@@ -1,7 +1,7 @@
 {
   "ticker": "AAPL",
-  "as_of": "2026-12-21",
-  "generated_at": "2026-12-21T22:23:39Z",
+  "as_of": "2026-12-24",
+  "generated_at": "2026-12-25T22:06:41Z",
   "query_frequency": "latest_trading_day",
   "anchor_frequency": "month_end",
   "history_cutoff": {
@@ -10,46 +10,46 @@
     "3y": "2024-10-31"
   },
   "short_grid": {
-    "5d_alpha": -0.378,
-    "1m_alpha": -3.4886,
-    "3m_alpha": 3.9014,
-    "pattern": "001"
+    "5d_alpha": 0.55,
+    "1m_alpha": -0.8169,
+    "3m_alpha": 1.668,
+    "pattern": "101"
   },
   "mri": {
-    "heat": 0.3487,
-    "stress": 0.6306,
-    "geo": 0.2405,
+    "heat": 0.3899,
+    "stress": 0.5784,
+    "geo": 0.3033,
     "signal": "Neutral",
-    "heat_delta_20d": 0.0126,
-    "stress_delta_20d": 0.0161,
-    "geo_delta_20d": -0.0614
+    "heat_delta_20d": 0.0851,
+    "stress_delta_20d": -0.0832,
+    "geo_delta_20d": -0.0149
   },
   "horizons": {
     "6m": {
-      "p": 0.7353,
-      "wins": 12,
-      "n": 16,
+      "p": 0.5992,
+      "wins": 75,
+      "n": 125,
       "sufficient": true,
-      "alpha_mean": 6.1752,
-      "alpha_median": 5.6307
+      "alpha_mean": 3.4534,
+      "alpha_median": 3.7037
     },
     "1y": {
-      "p": 0.6176,
-      "wins": 10,
-      "n": 16,
+      "p": 0.627,
+      "wins": 76,
+      "n": 121,
       "sufficient": true,
-      "alpha_mean": 12.1824,
-      "alpha_median": 9.2757
+      "alpha_mean": 6.7587,
+      "alpha_median": 4.5804
     },
     "3y": {
-      "p": 0.6765,
-      "wins": 11,
-      "n": 16,
+      "p": 0.6905,
+      "wins": 72,
+      "n": 104,
       "sufficient": true,
-      "alpha_mean": 25.3585,
-      "alpha_median": 31.2546
+      "alpha_mean": 23.2273,
+      "alpha_median": 11.0524
     }
   },
-  "cohort": "same_ticker_nearby",
+  "cohort": "same_ticker_all",
   "schema_version": 2
 }
