@@ -1,0 +1,55 @@
+{
+  "ticker": "329200.KS",
+  "as_of": "2026-12-24",
+  "generated_at": "2026-12-26T18:42:12Z",
+  "query_frequency": "latest_trading_day",
+  "anchor_frequency": "month_end",
+  "history_cutoff": {
+    "6m": "2026-07-31",
+    "1y": "2026-03-31",
+    "3y": "2024-10-31"
+  },
+  "short_grid": {
+    "5d_alpha": -0.2551,
+    "1m_alpha": 3.0603,
+    "3m_alpha": 0.6383,
+    "pattern": "011"
+  },
+  "mri": {
+    "heat": 0.3921,
+    "stress": 0.5728,
+    "geo": 0.3038,
+    "signal": "Neutral",
+    "heat_delta_20d": 0.0873,
+    "stress_delta_20d": -0.0888,
+    "geo_delta_20d": -0.0144
+  },
+  "horizons": {
+    "6m": {
+      "p": 0.3393,
+      "wins": 28,
+      "n": 83,
+      "sufficient": true,
+      "alpha_mean": -2.816,
+      "alpha_median": -2.6745
+    },
+    "1y": {
+      "p": 0.2437,
+      "wins": 19,
+      "n": 79,
+      "sufficient": true,
+      "alpha_mean": -6.2207,
+      "alpha_median": -7.3521
+    },
+    "3y": {
+      "p": 0.1984,
+      "wins": 12,
+      "n": 62,
+      "sufficient": true,
+      "alpha_mean": -17.7556,
+      "alpha_median": -17.878
+    }
+  },
+  "cohort": "same_ticker_all",
+  "schema_version": 2
+}
