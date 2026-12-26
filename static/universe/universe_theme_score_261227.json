@@ -1,0 +1,713 @@
+{
+  "name": "THEME_SCORE_V1",
+  "type": "theme_scoring",
+  "created_at": "2026-12-27 03:49:46",
+  "source_theme_file": "universe_theme_000000.json",
+  "rules": {
+    "lookback_momentum_bars": 63,
+    "history_days_for_rank_change": 7,
+    "weights": {
+      "momentum": 0.4,
+      "DER": 0.35,
+      "RD": 0.15,
+      "rank_change": 0.1
+    },
+    "penalties": {
+      "orphan_penalty": 0.92,
+      "small_theme_penalty": 0.97,
+      "shrink_target": 0.5
+    },
+    "fallback_member_weight": 0.4,
+    "note": "percentile 기반(스케일 robust). 000000은 현재본, YYMMDD 스냅샷 보관."
+  },
+  "ranked_themes_v1": [
+    {
+      "theme": "Cybersecurity",
+      "score": 0.8159506807
+    },
+    {
+      "theme": "Defense",
+      "score": 0.6338298449
+    },
+    {
+      "theme": "Space",
+      "score": 0.6313337882
+    },
+    {
+      "theme": "Healthcare_Innovation",
+      "score": 0.5731655419
+    },
+    {
+      "theme": "Power_Grid",
+      "score": 0.5687161572
+    },
+    {
+      "theme": "Data_Center_Infrastructure",
+      "score": 0.5475886003
+    },
+    {
+      "theme": "Semiconductors",
+      "score": 0.5443194596
+    },
+    {
+      "theme": "FinTech_Payments",
+      "score": 0.5439766349
+    },
+    {
+      "theme": "Robotics_Automation",
+      "score": 0.5419444791
+    },
+    {
+      "theme": "AI",
+      "score": 0.5279711615
+    },
+    {
+      "theme": "Nuclear_Uranium",
+      "score": 0.5175261554
+    },
+    {
+      "theme": "Energy_Transition",
+      "score": 0.4998718212
+    },
+    {
+      "theme": "Crypto_Blockchain",
+      "score": 0.4307337154
+    }
+  ],
+  "theme_scores_v1": {
+    "Semiconductors": {
+      "score_v1": 0.5443194596,
+      "base_score": 0.5039994996,
+      "breadth_bonus": 1.08,
+      "size_penalty": 1.0,
+      "is_orphan": false,
+      "members_selected": 32,
+      "members_extended": 0,
+      "members_total": 32,
+      "fallback_members": [],
+      "fallback_member_count": 0,
+      "effective_member_weight_sum": 32.0,
+      "representative_scores": {
+        "AVGO": 0.8877001456,
+        "MPWR": 0.8249636099,
+        "SOXX": 0.8158296943
+      },
+      "avg_percentiles_raw": {
+        "momentum": 0.2808178675,
+        "DER": 0.7418577147,
+        "RD": 0.5869495997,
+        "rank_change": 0.4397971252
+      },
+      "avg_percentiles": {
+        "momentum": 0.2808178675,
+        "DER": 0.7418577147,
+        "RD": 0.5869495997,
+        "rank_change": 0.4397971252
+      },
+      "representatives": [
+        "AVGO",
+        "MPWR",
+        "SOXX"
+      ],
+      "representatives_selected_only": [
+        "AVGO",
+        "MPWR",
+        "SOXX"
+      ]
+    },
+    "Energy_Transition": {
+      "score_v1": 0.4998718212,
+      "base_score": 0.4628442789,
+      "breadth_bonus": 1.08,
+      "size_penalty": 1.0,
+      "is_orphan": false,
+      "members_selected": 114,
+      "members_extended": 0,
+      "members_total": 114,
+      "fallback_members": [
+        "TSN",
+        "PCAR",
+        "ADM"
+      ],
+      "fallback_member_count": 3,
+      "effective_member_weight_sum": 112.2,
+      "representative_scores": {
+        "APP": 0.9136826783,
+        "INSM": 0.8701601164,
+        "TKO": 0.8666302766
+      },
+      "avg_percentiles_raw": {
+        "momentum": 0.5000428119,
+        "DER": 0.4346794428,
+        "RD": 0.4367512785,
+        "rank_change": 0.451766574
+      },
+      "avg_percentiles": {
+        "momentum": 0.5000428119,
+        "DER": 0.4346794428,
+        "RD": 0.4367512785,
+        "rank_change": 0.451766574
+      },
+      "representatives": [
+        "APP",
+        "INSM",
+        "TKO"
+      ],
+      "representatives_selected_only": [
+        "APP",
+        "INSM",
+        "TKO"
+      ]
+    },
+    "FinTech_Payments": {
+      "score_v1": 0.5439766349,
+      "base_score": 0.5036820694,
+      "breadth_bonus": 1.08,
+      "size_penalty": 1.0,
+      "is_orphan": false,
+      "members_selected": 94,
+      "members_extended": 0,
+      "members_total": 94,
+      "fallback_members": [
+        "NDAQ",
+        "MSCI",
+        "AJG",
+        "CBOE",
+        "BRK-B",
+        "PGR",
+        "CME",
+        "ARES",
+        "ALL",
+        "ICE",
+        "WRB",
+        "AIZ",
+        "IBKR",
+        "BRO",
+        "WTW",
+        "MRSH",
+        "BR",
+        "CB",
+        "MCO",
+        "SPGI",
+        "BLK",
+        "KKR",
+        "TRV",
+        "BX",
+        "CINF",
+        "ACGL",
+        "APO",
+        "HIG",
+        "AMP",
+        "032830.KS",
+        "AON",
+        "RJF",
+        "WFC",
+        "BNY",
+        "102970.KS",
+        "JPM",
+        "IVZ",
+        "ERIE",
+        "AFL",
+        "105560.KS",
+        "HUM",
+        "006800.KS",
+        "MS",
+        "HOOD",
+        "C",
+        "TRI",
+        "GS",
+        "PAYX",
+        "STT",
+        "SCHW",
+        "COIN",
+        "AIG",
+        "PRU",
+        "466940.KS",
+        "NTRS",
+        "FDS",
+        "MET",
+        "JKHY",
+        "BAC",
+        "FITB",
+        "CFG",
+        "DX-Y.NYB",
+        "BEN",
+        "GL",
+        "PFG",
+        "PNC",
+        "FISV",
+        "CI",
+        "TFC",
+        "USB",
+        "RF",
+        "TROW",
+        "HBAN"
+      ],
+      "fallback_member_count": 73,
+      "effective_member_weight_sum": 50.2,
+      "representative_scores": {
+        "SHOP": 0.8946870451,
+        "CAH": 0.8236535662,
+        "NDAQ": 0.8211062591
+      },
+      "avg_percentiles_raw": {
+        "momentum": 0.4555402843,
+        "DER": 0.5444249204,
+        "RD": 0.4993098929,
+        "rank_change": 0.5602074961
+      },
+      "avg_percentiles": {
+        "momentum": 0.4555402843,
+        "DER": 0.5444249204,
+        "RD": 0.4993098929,
+        "rank_change": 0.5602074961
+      },
+      "representatives": [
+        "SHOP",
+        "CAH",
+        "NDAQ"
+      ],
+      "representatives_selected_only": [
+        "SHOP",
+        "CAH",
+        "NDAQ"
+      ]
+    },
+    "AI": {
+      "score_v1": 0.5279711615,
+      "base_score": 0.4888621865,
+      "breadth_bonus": 1.08,
+      "size_penalty": 1.0,
+      "is_orphan": false,
+      "members_selected": 149,
+      "members_extended": 0,
+      "members_total": 149,
+      "fallback_members": [],
+      "fallback_member_count": 0,
+      "effective_member_weight_sum": 149.0,
+      "representative_scores": {
+        "APP": 0.9136826783,
+        "ANET": 0.8854075691,
+        "PLTR": 0.869286754
+      },
+      "avg_percentiles_raw": {
+        "momentum": 0.47930893,
+        "DER": 0.5063743736,
+        "RD": 0.4775455975,
+        "rank_change": 0.4827574417
+      },
+      "avg_percentiles": {
+        "momentum": 0.47930893,
+        "DER": 0.5063743736,
+        "RD": 0.4775455975,
+        "rank_change": 0.4827574417
+      },
+      "representatives": [
+        "APP",
+        "ANET",
+        "PLTR"
+      ],
+      "representatives_selected_only": [
+        "APP",
+        "ANET",
+        "PLTR"
+      ]
+    },
+    "Healthcare_Innovation": {
+      "score_v1": 0.5731655419,
+      "base_score": 0.5307088351,
+      "breadth_bonus": 1.08,
+      "size_penalty": 1.0,
+      "is_orphan": false,
+      "members_selected": 66,
+      "members_extended": 0,
+      "members_total": 66,
+      "fallback_members": [],
+      "fallback_member_count": 0,
+      "effective_member_weight_sum": 66.0,
+      "representative_scores": {
+        "INSM": 0.8701601164,
+        "HCA": 0.823944687,
+        "CAH": 0.8236535662
+      },
+      "avg_percentiles_raw": {
+        "momentum": 0.6410061312,
+        "DER": 0.4171959772,
+        "RD": 0.5349675797,
+        "rank_change": 0.4804265361
+      },
+      "avg_percentiles": {
+        "momentum": 0.6410061312,
+        "DER": 0.4171959772,
+        "RD": 0.5349675797,
+        "rank_change": 0.4804265361
+      },
+      "representatives": [
+        "INSM",
+        "HCA",
+        "CAH"
+      ],
+      "representatives_selected_only": [
+        "INSM",
+        "HCA",
+        "CAH"
+      ]
+    },
+    "Space": {
+      "score_v1": 0.6313337882,
+      "base_score": 0.5845683224,
+      "breadth_bonus": 1.08,
+      "size_penalty": 1.0,
+      "is_orphan": false,
+      "members_selected": 32,
+      "members_extended": 0,
+      "members_total": 32,
+      "fallback_members": [],
+      "fallback_member_count": 0,
+      "effective_member_weight_sum": 32.0,
+      "representative_scores": {
+        "TDG": 0.8533114993,
+        "HWM": 0.8497452693,
+        "GE": 0.824636099
+      },
+      "avg_percentiles_raw": {
+        "momentum": 0.5942731077,
+        "DER": 0.5735534934,
+        "RD": 0.5388009461,
+        "rank_change": 0.652952147
+      },
+      "avg_percentiles": {
+        "momentum": 0.5942731077,
+        "DER": 0.5735534934,
+        "RD": 0.5388009461,
+        "rank_change": 0.652952147
+      },
+      "representatives": [
+        "TDG",
+        "HWM",
+        "GE"
+      ],
+      "representatives_selected_only": [
+        "TDG",
+        "HWM",
+        "GE"
+      ]
+    },
+    "Robotics_Automation": {
+      "score_v1": 0.5419444791,
+      "base_score": 0.5018004436,
+      "breadth_bonus": 1.08,
+      "size_penalty": 1.0,
+      "is_orphan": false,
+      "members_selected": 48,
+      "members_extended": 0,
+      "members_total": 48,
+      "fallback_members": [
+        "MSI",
+        "CPRT",
+        "URI",
+        "PWR",
+        "RSG",
+        "FER",
+        "WM",
+        "PH",
+        "ROL",
+        "LIN",
+        "EME",
+        "FDXF",
+        "AME",
+        "CHRW",
+        "ODFL",
+        "117700.KS",
+        "CAT",
+        "J",
+        "DOV",
+        "CCJ",
+        "466920.KS",
+        "MAS",
+        "FTV",
+        "NDSN",
+        "SWK",
+        "EFX",
+        "IEX",
+        "SMR",
+        "PLD",
+        "AOS",
+        "CARR"
+      ],
+      "fallback_member_count": 31,
+      "effective_member_weight_sum": 29.4,
+      "representative_scores": {
+        "MSI": 0.8301673945,
+        "CPRT": 0.7879548763,
+        "URI": 0.7751091703
+      },
+      "avg_percentiles_raw": {
+        "momentum": 0.4757597362,
+        "DER": 0.5591203002,
+        "RD": 0.4689075048,
+        "rank_change": 0.4546831833
+      },
+      "avg_percentiles": {
+        "momentum": 0.4757597362,
+        "DER": 0.5591203002,
+        "RD": 0.4689075048,
+        "rank_change": 0.4546831833
+      },
+      "representatives": [
+        "MSI",
+        "CPRT",
+        "URI"
+      ],
+      "representatives_selected_only": [
+        "MSI",
+        "CPRT",
+        "URI"
+      ]
+    },
+    "Data_Center_Infrastructure": {
+      "score_v1": 0.5475886003,
+      "base_score": 0.5070264818,
+      "breadth_bonus": 1.08,
+      "size_penalty": 1.0,
+      "is_orphan": false,
+      "members_selected": 57,
+      "members_extended": 0,
+      "members_total": 57,
+      "fallback_members": [],
+      "fallback_member_count": 0,
+      "effective_member_weight_sum": 57.0,
+      "representative_scores": {
+        "AVGO": 0.8877001456,
+        "ANET": 0.8854075691,
+        "META": 0.8447598253
+      },
+      "avg_percentiles_raw": {
+        "momentum": 0.440154243,
+        "DER": 0.5794070329,
+        "RD": 0.5389054879,
+        "rank_change": 0.4733649991
+      },
+      "avg_percentiles": {
+        "momentum": 0.440154243,
+        "DER": 0.5794070329,
+        "RD": 0.5389054879,
+        "rank_change": 0.4733649991
+      },
+      "representatives": [
+        "AVGO",
+        "ANET",
+        "META"
+      ],
+      "representatives_selected_only": [
+        "AVGO",
+        "ANET",
+        "META"
+      ]
+    },
+    "Cybersecurity": {
+      "score_v1": 0.8159506807,
+      "base_score": 0.7555098895,
+      "breadth_bonus": 1.08,
+      "size_penalty": 1.0,
+      "is_orphan": false,
+      "members_selected": 17,
+      "members_extended": 0,
+      "members_total": 17,
+      "fallback_members": [],
+      "fallback_member_count": 0,
+      "effective_member_weight_sum": 17.0,
+      "representative_scores": {
+        "FTNT": 0.8884643377,
+        "PANW": 0.861062591,
+        "TDG": 0.8533114993
+      },
+      "avg_percentiles_raw": {
+        "momentum": 0.8868910009,
+        "DER": 0.6170048806,
+        "RD": 0.8153095299,
+        "rank_change": 0.6250535149
+      },
+      "avg_percentiles": {
+        "momentum": 0.8868910009,
+        "DER": 0.6170048806,
+        "RD": 0.8153095299,
+        "rank_change": 0.6250535149
+      },
+      "representatives": [
+        "FTNT",
+        "PANW",
+        "TDG"
+      ],
+      "representatives_selected_only": [
+        "FTNT",
+        "PANW",
+        "TDG"
+      ]
+    },
+    "Defense": {
+      "score_v1": 0.6338298449,
+      "base_score": 0.586879486,
+      "breadth_bonus": 1.08,
+      "size_penalty": 1.0,
+      "is_orphan": false,
+      "members_selected": 29,
+      "members_extended": 0,
+      "members_total": 29,
+      "fallback_members": [],
+      "fallback_member_count": 0,
+      "effective_member_weight_sum": 29.0,
+      "representative_scores": {
+        "TDG": 0.8533114993,
+        "HWM": 0.8497452693,
+        "GE": 0.824636099
+      },
+      "avg_percentiles_raw": {
+        "momentum": 0.5843999398,
+        "DER": 0.5952667771,
+        "RD": 0.5383476384,
+        "rank_change": 0.6402399237
+      },
+      "avg_percentiles": {
+        "momentum": 0.5843999398,
+        "DER": 0.5952667771,
+        "RD": 0.5383476384,
+        "rank_change": 0.6402399237
+      },
+      "representatives": [
+        "TDG",
+        "HWM",
+        "GE"
+      ],
+      "representatives_selected_only": [
+        "TDG",
+        "HWM",
+        "GE"
+      ]
+    },
+    "Nuclear_Uranium": {
+      "score_v1": 0.5175261554,
+      "base_score": 0.5049035662,
+      "breadth_bonus": 1.025,
+      "size_penalty": 1.0,
+      "is_orphan": false,
+      "members_selected": 8,
+      "members_extended": 0,
+      "members_total": 8,
+      "fallback_members": [],
+      "fallback_member_count": 0,
+      "effective_member_weight_sum": 8.0,
+      "representative_scores": {
+        "CEG": 0.7556404658,
+        "BWXT": 0.6283842795,
+        "434730.KS": 0.5412299854
+      },
+      "avg_percentiles_raw": {
+        "momentum": 0.2508187773,
+        "DER": 0.903202329,
+        "RD": 0.2933951965,
+        "rank_change": 0.4689774381
+      },
+      "avg_percentiles": {
+        "momentum": 0.3338791849,
+        "DER": 0.7688015526,
+        "RD": 0.3622634643,
+        "rank_change": 0.4793182921
+      },
+      "representatives": [
+        "CEG",
+        "BWXT",
+        "434730.KS"
+      ],
+      "representatives_selected_only": [
+        "CEG",
+        "BWXT",
+        "434730.KS"
+      ]
+    },
+    "Power_Grid": {
+      "score_v1": 0.5687161572,
+      "base_score": 0.5265890344,
+      "breadth_bonus": 1.08,
+      "size_penalty": 1.0,
+      "is_orphan": false,
+      "members_selected": 54,
+      "members_extended": 0,
+      "members_total": 54,
+      "fallback_members": [],
+      "fallback_member_count": 0,
+      "effective_member_weight_sum": 54.0,
+      "representative_scores": {
+        "MCK": 0.8431586608,
+        "MPWR": 0.8249636099,
+        "VST": 0.8238355167
+      },
+      "avg_percentiles_raw": {
+        "momentum": 0.5260526174,
+        "DER": 0.5362418459,
+        "RD": 0.5321985013,
+        "rank_change": 0.4865356623
+      },
+      "avg_percentiles": {
+        "momentum": 0.5260526174,
+        "DER": 0.5362418459,
+        "RD": 0.5321985013,
+        "rank_change": 0.4865356623
+      },
+      "representatives": [
+        "MCK",
+        "MPWR",
+        "VST"
+      ],
+      "representatives_selected_only": [
+        "MCK",
+        "MPWR",
+        "VST"
+      ]
+    },
+    "Crypto_Blockchain": {
+      "score_v1": 0.4307337154,
+      "base_score": 0.4102225861,
+      "breadth_bonus": 1.05,
+      "size_penalty": 1.0,
+      "is_orphan": false,
+      "members_selected": 11,
+      "members_extended": 0,
+      "members_total": 11,
+      "fallback_members": [],
+      "fallback_member_count": 0,
+      "effective_member_weight_sum": 11.0,
+      "representative_scores": {
+        "TRX-USD": 0.5249272198,
+        "BTC-USD": 0.5077874818,
+        "BNB-USD": 0.5003275109
+      },
+      "avg_percentiles_raw": {
+        "momentum": 0.0481672621,
+        "DER": 0.894270213,
+        "RD": 0.1493317454,
+        "rank_change": 0.4739976181
+      },
+      "avg_percentiles": {
+        "momentum": 0.0858199903,
+        "DER": 0.861414362,
+        "RD": 0.1785541,
+        "rank_change": 0.4761644833
+      },
+      "representatives": [
+        "TRX-USD",
+        "BTC-USD",
+        "BNB-USD"
+      ],
+      "representatives_selected_only": [
+        "TRX-USD",
+        "BTC-USD",
+        "BNB-USD"
+      ]
+    }
+  },
+  "stats": {
+    "themes_scored": 13,
+    "tickers_seen": 688
+  }
+}
