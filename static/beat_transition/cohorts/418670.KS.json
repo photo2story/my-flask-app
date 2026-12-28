@@ -1,11 +1,11 @@
 {
   "ticker": "418670.KS",
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-28",
   "anchor_frequency": "month_end",
   "history_cutoff": {
     "6m": "2026-07-31",
     "1y": "2026-03-31",
-    "3y": "2024-10-31"
+    "3y": "2024-11-30"
   },
   "by_pattern_signal": {
     "111|Neutral": {
@@ -82,7 +82,7 @@
         "wins": 1,
         "n": 4,
         "sufficient": true,
-        "alpha_mean": -29.7139,
+        "alpha_mean": -29.714,
         "alpha_median": -21.0736
       }
     },
@@ -234,10 +234,12 @@
         "alpha_median": -11.042
       },
       "3y": {
-        "p": 0.5,
-        "wins": 0,
-        "n": 0,
-        "sufficient": false
+        "p": 0.75,
+        "wins": 1,
+        "n": 1,
+        "sufficient": false,
+        "alpha_mean": 33.0684,
+        "alpha_median": 33.0684
       }
     },
     "101|GeoWatch": {

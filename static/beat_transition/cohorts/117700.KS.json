@@ -1,11 +1,11 @@
 {
   "ticker": "117700.KS",
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-28",
   "anchor_frequency": "month_end",
   "history_cutoff": {
     "6m": "2026-07-31",
     "1y": "2026-03-31",
-    "3y": "2024-10-31"
+    "3y": "2024-11-30"
   },
   "by_pattern_signal": {
     "000|Neutral": {
@@ -26,11 +26,11 @@
         "alpha_median": 3.4752
       },
       "3y": {
-        "p": 0.3421,
-        "wins": 6,
-        "n": 18,
+        "p": 0.375,
+        "wins": 7,
+        "n": 19,
         "sufficient": true,
-        "alpha_mean": -5.4534,
+        "alpha_mean": -0.3716,
         "alpha_median": -5.9987
       }
     },
@@ -62,27 +62,27 @@
     },
     "100|GeoWatch": {
       "6m": {
-        "p": 0.5,
+        "p": 0.625,
         "wins": 2,
-        "n": 4,
+        "n": 3,
         "sufficient": false,
-        "alpha_mean": -2.5194,
+        "alpha_mean": 2.8519,
         "alpha_median": 6.9164
       },
       "1y": {
-        "p": 0.3,
+        "p": 0.375,
         "wins": 1,
-        "n": 4,
+        "n": 3,
         "sufficient": false,
-        "alpha_mean": -4.3675,
+        "alpha_mean": 3.4602,
         "alpha_median": -4.539
       },
       "3y": {
-        "p": 0.5,
+        "p": 0.625,
         "wins": 2,
-        "n": 4,
+        "n": 3,
         "sufficient": true,
-        "alpha_mean": -8.5461,
+        "alpha_mean": -3.6404,
         "alpha_median": 0.2248
       }
     },
@@ -218,27 +218,27 @@
     },
     "100|Neutral": {
       "6m": {
+        "p": 0.3235,
+        "wins": 5,
+        "n": 16,
+        "sufficient": true,
+        "alpha_mean": -4.597,
+        "alpha_median": -9.081
+      },
+      "1y": {
         "p": 0.3438,
         "wins": 5,
         "n": 15,
         "sufficient": true,
-        "alpha_mean": -3.6613,
-        "alpha_median": -9.081
-      },
-      "1y": {
-        "p": 0.3667,
-        "wins": 5,
-        "n": 14,
-        "sufficient": true,
-        "alpha_mean": 6.9731,
-        "alpha_median": -1.7328
+        "alpha_mean": 4.6515,
+        "alpha_median": -2.0533
       },
       "3y": {
-        "p": 0.6071,
+        "p": 0.5667,
         "wins": 8,
-        "n": 13,
+        "n": 14,
         "sufficient": true,
-        "alpha_mean": 16.9736,
+        "alpha_mean": 14.0995,
         "alpha_median": 11.545
       }
     },

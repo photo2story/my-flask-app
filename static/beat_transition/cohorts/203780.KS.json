@@ -1,11 +1,11 @@
 {
   "ticker": "203780.KS",
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-28",
   "anchor_frequency": "month_end",
   "history_cutoff": {
     "6m": "2026-07-31",
     "1y": "2026-03-31",
-    "3y": "2024-10-31"
+    "3y": "2024-11-30"
   },
   "by_pattern_signal": {
     "000|Neutral": {
@@ -62,27 +62,27 @@
     },
     "111|GeoWatch": {
       "6m": {
-        "p": 0.3,
+        "p": 0.375,
         "wins": 1,
-        "n": 4,
+        "n": 3,
         "sufficient": false,
-        "alpha_mean": 0.557,
+        "alpha_mean": 2.371,
         "alpha_median": -0.1368
       },
       "1y": {
-        "p": 0.5,
+        "p": 0.625,
         "wins": 2,
-        "n": 4,
+        "n": 3,
         "sufficient": false,
-        "alpha_mean": 0.2345,
+        "alpha_mean": 3.3462,
         "alpha_median": 5.6309
       },
       "3y": {
-        "p": 0.5,
+        "p": 0.625,
         "wins": 2,
-        "n": 4,
+        "n": 3,
         "sufficient": true,
-        "alpha_mean": 4.9655,
+        "alpha_mean": 12.0224,
         "alpha_median": 5.8016
       }
     },
@@ -234,11 +234,11 @@
         "alpha_median": 1.0562
       },
       "3y": {
-        "p": 0.5,
-        "wins": 3,
-        "n": 6,
+        "p": 0.5625,
+        "wins": 4,
+        "n": 7,
         "sufficient": true,
-        "alpha_mean": -1.8293,
+        "alpha_mean": 2.6852,
         "alpha_median": 2.8625
       }
     },
@@ -296,28 +296,28 @@
     },
     "111|Neutral": {
       "6m": {
-        "p": 0.5667,
+        "p": 0.5312,
         "wins": 8,
-        "n": 14,
+        "n": 15,
         "sufficient": true,
-        "alpha_mean": 4.7284,
-        "alpha_median": 7.6552
+        "alpha_mean": 4.0875,
+        "alpha_median": 4.1227
       },
       "1y": {
-        "p": 0.5357,
+        "p": 0.5,
         "wins": 7,
-        "n": 13,
+        "n": 14,
         "sufficient": true,
-        "alpha_mean": 1.6419,
+        "alpha_mean": 0.8746,
         "alpha_median": 2.5036
       },
       "3y": {
-        "p": 0.1667,
+        "p": 0.15,
         "wins": 1,
-        "n": 8,
+        "n": 9,
         "sufficient": true,
-        "alpha_mean": -8.2302,
-        "alpha_median": -4.2355
+        "alpha_mean": -9.1163,
+        "alpha_median": -10.6381
       }
     },
     "000|CashBuild": {
