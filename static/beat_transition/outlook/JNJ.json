@@ -1,55 +1,55 @@
 {
   "ticker": "JNJ",
-  "as_of": "2026-12-24",
-  "generated_at": "2026-12-27T05:49:12Z",
+  "as_of": "2026-12-28",
+  "generated_at": "2026-12-28T22:10:58Z",
   "query_frequency": "latest_trading_day",
   "anchor_frequency": "month_end",
   "history_cutoff": {
     "6m": "2026-07-31",
     "1y": "2026-03-31",
-    "3y": "2024-10-31"
+    "3y": "2024-11-30"
   },
   "short_grid": {
-    "5d_alpha": -0.3555,
-    "1m_alpha": -2.979,
-    "3m_alpha": -0.8193,
-    "pattern": "000"
+    "5d_alpha": 0.5898,
+    "1m_alpha": -6.0434,
+    "3m_alpha": 0.5174,
+    "pattern": "101"
   },
   "mri": {
-    "heat": 0.3899,
-    "stress": 0.5784,
-    "geo": 0.3033,
+    "heat": 0.3979,
+    "stress": 0.5629,
+    "geo": 0.2854,
     "signal": "Neutral",
-    "heat_delta_20d": 0.0851,
-    "stress_delta_20d": -0.0832,
-    "geo_delta_20d": -0.0149
+    "heat_delta_20d": 0.0926,
+    "stress_delta_20d": -0.1119,
+    "geo_delta_20d": -0.0253
   },
   "horizons": {
     "6m": {
-      "p": 0.5625,
-      "wins": 13,
-      "n": 23,
+      "p": 0.4325,
+      "wins": 54,
+      "n": 125,
       "sufficient": true,
-      "alpha_mean": 1.8726,
-      "alpha_median": 1.1753
+      "alpha_mean": -0.1575,
+      "alpha_median": -1.6404
     },
     "1y": {
-      "p": 0.3696,
-      "wins": 8,
-      "n": 22,
+      "p": 0.4385,
+      "wins": 53,
+      "n": 121,
       "sufficient": true,
-      "alpha_mean": -0.8993,
-      "alpha_median": -6.1263
+      "alpha_mean": -1.1543,
+      "alpha_median": -4.2377
     },
     "3y": {
-      "p": 0.4048,
-      "wins": 8,
-      "n": 20,
+      "p": 0.3443,
+      "wins": 36,
+      "n": 105,
       "sufficient": true,
-      "alpha_mean": -8.3386,
-      "alpha_median": -6.5925
+      "alpha_mean": -6.6674,
+      "alpha_median": -8.5852
     }
   },
-  "cohort": "same_ticker_exact",
+  "cohort": "same_ticker_all",
   "schema_version": 2
 }
