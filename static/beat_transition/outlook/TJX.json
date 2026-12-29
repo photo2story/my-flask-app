@@ -1,7 +1,7 @@
 {
   "ticker": "TJX",
-  "as_of": "2026-12-28",
-  "generated_at": "2026-12-28T22:11:06Z",
+  "as_of": "2026-12-29",
+  "generated_at": "2026-12-29T22:24:34Z",
   "query_frequency": "latest_trading_day",
   "anchor_frequency": "month_end",
   "history_cutoff": {
@@ -10,46 +10,46 @@
     "3y": "2024-11-30"
   },
   "short_grid": {
-    "5d_alpha": 0.7302,
-    "1m_alpha": -0.242,
-    "3m_alpha": 1.0493,
-    "pattern": "101"
+    "5d_alpha": 1.7032,
+    "1m_alpha": 1.1923,
+    "3m_alpha": 4.6674,
+    "pattern": "111"
   },
   "mri": {
     "heat": 0.3979,
     "stress": 0.5629,
     "geo": 0.2854,
     "signal": "Neutral",
-    "heat_delta_20d": 0.0926,
-    "stress_delta_20d": -0.1119,
-    "geo_delta_20d": -0.0253
+    "heat_delta_20d": 0.0751,
+    "stress_delta_20d": -0.1073,
+    "geo_delta_20d": -0.0184
   },
   "horizons": {
     "6m": {
-      "p": 0.4405,
-      "wins": 55,
-      "n": 125,
+      "p": 0.3269,
+      "wins": 8,
+      "n": 25,
       "sufficient": true,
-      "alpha_mean": 0.3057,
-      "alpha_median": -1.9625
+      "alpha_mean": -1.5532,
+      "alpha_median": -5.0598
     },
     "1y": {
-      "p": 0.5041,
-      "wins": 61,
-      "n": 121,
+      "p": 0.46,
+      "wins": 11,
+      "n": 24,
       "sufficient": true,
-      "alpha_mean": 1.1566,
-      "alpha_median": 0.6129
+      "alpha_mean": -2.5034,
+      "alpha_median": -0.1253
     },
     "3y": {
-      "p": 0.6651,
-      "wins": 70,
-      "n": 105,
+      "p": 0.5,
+      "wins": 10,
+      "n": 20,
       "sufficient": true,
-      "alpha_mean": 8.0462,
-      "alpha_median": 9.7483
+      "alpha_mean": 0.5762,
+      "alpha_median": 2.3192
     }
   },
-  "cohort": "same_ticker_all",
+  "cohort": "same_ticker_exact",
   "schema_version": 2
 }
