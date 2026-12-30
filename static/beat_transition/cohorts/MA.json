@@ -1,6 +1,6 @@
 {
   "ticker": "MA",
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "anchor_frequency": "month_end",
   "history_cutoff": {
     "6m": "2026-07-31",
@@ -10,28 +10,28 @@
   "by_pattern_signal": {
     "111|Neutral": {
       "6m": {
-        "p": 0.4032,
-        "wins": 12,
-        "n": 30,
+        "p": 0.4219,
+        "wins": 13,
+        "n": 31,
         "sufficient": true,
-        "alpha_mean": -1.7644,
+        "alpha_mean": -1.4589,
         "alpha_median": -0.988
       },
       "1y": {
-        "p": 0.45,
-        "wins": 13,
-        "n": 29,
+        "p": 0.4677,
+        "wins": 14,
+        "n": 30,
         "sufficient": true,
-        "alpha_mean": -5.1257,
-        "alpha_median": -1.3203
+        "alpha_mean": -4.4835,
+        "alpha_median": -1.0072
       },
       "3y": {
-        "p": 0.3542,
-        "wins": 8,
-        "n": 23,
+        "p": 0.38,
+        "wins": 9,
+        "n": 24,
         "sufficient": true,
-        "alpha_mean": -7.5937,
-        "alpha_median": -7.0323
+        "alpha_mean": -4.9948,
+        "alpha_median": -5.2311
       }
     },
     "111|RiskWatch": {
@@ -140,28 +140,28 @@
     },
     "111|GeoWatch": {
       "6m": {
-        "p": 0.5,
-        "wins": 5,
-        "n": 10,
+        "p": 0.5769,
+        "wins": 7,
+        "n": 12,
         "sufficient": true,
-        "alpha_mean": 0.7412,
-        "alpha_median": 0.7003
+        "alpha_mean": 1.9563,
+        "alpha_median": 4.0085
       },
       "1y": {
-        "p": 0.5909,
-        "wins": 6,
-        "n": 10,
+        "p": 0.6538,
+        "wins": 8,
+        "n": 12,
         "sufficient": true,
-        "alpha_mean": -1.5727,
-        "alpha_median": 1.7138
+        "alpha_mean": 1.8435,
+        "alpha_median": 2.9471
       },
       "3y": {
-        "p": 0.5,
-        "wins": 5,
-        "n": 10,
+        "p": 0.5769,
+        "wins": 7,
+        "n": 12,
         "sufficient": true,
-        "alpha_mean": 4.3728,
-        "alpha_median": 2.763
+        "alpha_mean": 9.202,
+        "alpha_median": 21.8305
       }
     },
     "011|GeoWatch": {
@@ -244,83 +244,109 @@
     },
     "111|CashBuild": {
       "6m": {
-        "p": 0.9,
-        "wins": 4,
-        "n": 4,
+        "p": 0.75,
+        "wins": 1,
+        "n": 1,
         "sufficient": false,
-        "alpha_mean": 7.7257,
-        "alpha_median": 7.7041
+        "alpha_mean": 7.1354,
+        "alpha_median": 7.1354
       },
       "1y": {
-        "p": 0.9,
-        "wins": 4,
-        "n": 4,
+        "p": 0.75,
+        "wins": 1,
+        "n": 1,
         "sufficient": false,
-        "alpha_mean": 17.529,
+        "alpha_mean": 18.1252,
         "alpha_median": 18.1252
       },
       "3y": {
-        "p": 0.9,
-        "wins": 4,
-        "n": 4,
-        "sufficient": true,
-        "alpha_mean": 42.748,
+        "p": 0.75,
+        "wins": 1,
+        "n": 1,
+        "sufficient": false,
+        "alpha_mean": 49.5172,
         "alpha_median": 49.5172
       }
     },
-    "001|CashBuild": {
+    "001|Neutral": {
       "6m": {
-        "p": 0.75,
-        "wins": 1,
-        "n": 1,
+        "p": 0.3571,
+        "wins": 2,
+        "n": 6,
         "sufficient": false,
-        "alpha_mean": 12.4187,
-        "alpha_median": 12.4187
+        "alpha_mean": -1.6426,
+        "alpha_median": -0.3342
       },
       "1y": {
-        "p": 0.75,
-        "wins": 1,
-        "n": 1,
-        "sufficient": false,
-        "alpha_mean": 26.1243,
-        "alpha_median": 26.1243
+        "p": 0.3571,
+        "wins": 2,
+        "n": 6,
+        "sufficient": true,
+        "alpha_mean": -1.5762,
+        "alpha_median": -1.2267
       },
       "3y": {
-        "p": 0.75,
-        "wins": 1,
-        "n": 1,
-        "sufficient": false,
-        "alpha_mean": 60.3223,
-        "alpha_median": 60.3223
+        "p": 0.3571,
+        "wins": 2,
+        "n": 6,
+        "sufficient": true,
+        "alpha_mean": 5.2756,
+        "alpha_median": -1.3721
       }
     },
     "011|CashBuild": {
       "6m": {
-        "p": 0.8333,
-        "wins": 2,
-        "n": 2,
+        "p": 0.75,
+        "wins": 1,
+        "n": 1,
         "sufficient": false,
-        "alpha_mean": 2.3292,
-        "alpha_median": 2.9028
+        "alpha_mean": 1.7556,
+        "alpha_median": 1.7556
       },
       "1y": {
-        "p": 0.8333,
-        "wins": 2,
-        "n": 2,
+        "p": 0.75,
+        "wins": 1,
+        "n": 1,
         "sufficient": false,
-        "alpha_mean": 21.4392,
-        "alpha_median": 24.4003
+        "alpha_mean": 18.4781,
+        "alpha_median": 18.4781
       },
       "3y": {
-        "p": 0.8333,
-        "wins": 2,
-        "n": 2,
+        "p": 0.75,
+        "wins": 1,
+        "n": 1,
         "sufficient": false,
-        "alpha_mean": 49.0533,
+        "alpha_mean": 54.9949,
         "alpha_median": 54.9949
       }
     },
-    "100|CashBuild": {
+    "011|Neutral": {
+      "6m": {
+        "p": 0.4167,
+        "wins": 2,
+        "n": 5,
+        "sufficient": false,
+        "alpha_mean": -2.7321,
+        "alpha_median": -0.6513
+      },
+      "1y": {
+        "p": 0.4167,
+        "wins": 2,
+        "n": 5,
+        "sufficient": true,
+        "alpha_mean": -0.7546,
+        "alpha_median": -2.6628
+      },
+      "3y": {
+        "p": 0.5,
+        "wins": 2,
+        "n": 4,
+        "sufficient": true,
+        "alpha_mean": 0.2742,
+        "alpha_median": 11.3444
+      }
+    },
+    "100|GeoWatch": {
       "6m": {
         "p": 0.75,
         "wins": 1,
@@ -370,32 +396,6 @@
         "sufficient": false,
         "alpha_mean": 12.3361,
         "alpha_median": 12.3361
-      }
-    },
-    "001|Neutral": {
-      "6m": {
-        "p": 0.25,
-        "wins": 1,
-        "n": 5,
-        "sufficient": false,
-        "alpha_mean": -4.4549,
-        "alpha_median": -3.896
-      },
-      "1y": {
-        "p": 0.25,
-        "wins": 1,
-        "n": 5,
-        "sufficient": true,
-        "alpha_mean": -7.1164,
-        "alpha_median": -3.1279
-      },
-      "3y": {
-        "p": 0.25,
-        "wins": 1,
-        "n": 5,
-        "sufficient": true,
-        "alpha_mean": -5.7338,
-        "alpha_median": -4.6708
       }
     },
     "010|RiskWatch": {
@@ -526,32 +526,6 @@
         "sufficient": true,
         "alpha_mean": -13.2439,
         "alpha_median": -2.2422
-      }
-    },
-    "011|Neutral": {
-      "6m": {
-        "p": 0.3,
-        "wins": 1,
-        "n": 4,
-        "sufficient": false,
-        "alpha_mean": -4.1408,
-        "alpha_median": -0.6513
-      },
-      "1y": {
-        "p": 0.3,
-        "wins": 1,
-        "n": 4,
-        "sufficient": false,
-        "alpha_mean": -7.0433,
-        "alpha_median": -2.6628
-      },
-      "3y": {
-        "p": 0.375,
-        "wins": 1,
-        "n": 3,
-        "sufficient": true,
-        "alpha_mean": -14.005,
-        "alpha_median": -25.1521
       }
     },
     "000|GeoWatch": {

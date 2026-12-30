@@ -1,6 +1,6 @@
 {
   "ticker": "MDB",
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "anchor_frequency": "month_end",
   "history_cutoff": {
     "6m": "2026-07-31",
@@ -8,30 +8,30 @@
     "3y": "2024-11-30"
   },
   "by_pattern_signal": {
-    "111|CashBuild": {
+    "111|GeoWatch": {
       "6m": {
-        "p": 0.75,
-        "wins": 1,
-        "n": 1,
+        "p": 0.5833,
+        "wins": 3,
+        "n": 5,
         "sufficient": false,
-        "alpha_mean": 20.2176,
-        "alpha_median": 20.2176
+        "alpha_mean": 3.67,
+        "alpha_median": 14.8172
       },
       "1y": {
-        "p": 0.75,
-        "wins": 1,
-        "n": 1,
-        "sufficient": false,
-        "alpha_mean": 114.1144,
-        "alpha_median": 114.1144
+        "p": 0.5833,
+        "wins": 3,
+        "n": 5,
+        "sufficient": true,
+        "alpha_mean": 26.9158,
+        "alpha_median": 3.2873
       },
       "3y": {
-        "p": 0.75,
-        "wins": 1,
-        "n": 1,
-        "sufficient": false,
-        "alpha_mean": 139.524,
-        "alpha_median": 139.524
+        "p": 0.4167,
+        "wins": 2,
+        "n": 5,
+        "sufficient": true,
+        "alpha_mean": 33.6334,
+        "alpha_median": -15.1563
       }
     },
     "000|GeoWatch": {
@@ -58,32 +58,6 @@
         "sufficient": true,
         "alpha_mean": 55.9542,
         "alpha_median": 48.8089
-      }
-    },
-    "111|GeoWatch": {
-      "6m": {
-        "p": 0.5,
-        "wins": 2,
-        "n": 4,
-        "sufficient": false,
-        "alpha_mean": -0.4669,
-        "alpha_median": 14.8172
-      },
-      "1y": {
-        "p": 0.5,
-        "wins": 2,
-        "n": 4,
-        "sufficient": false,
-        "alpha_mean": 5.1161,
-        "alpha_median": 3.2873
-      },
-      "3y": {
-        "p": 0.3,
-        "wins": 1,
-        "n": 4,
-        "sufficient": true,
-        "alpha_mean": 7.1607,
-        "alpha_median": -15.1563
       }
     },
     "011|RiskWatch": {
